@@ -10,6 +10,12 @@ class TimeParameters:
     """
 
     def __init__(self, span_sec=10, interval_sec=0.1):
+        """
+        Constructor
+        span_sec: Simulated time T[s], the length of the simulation
+        interval_sec: Time step dt[s], the interval between two frames
+        """
+
         self.span_sec = span_sec
         self.interval_sec = interval_sec
         self.interval_msec = interval_sec * 1000
